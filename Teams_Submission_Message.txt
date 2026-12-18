@@ -1,0 +1,15 @@
+Hello TA Bassant,
+
+Please find my submission for Task 1 (Data Visualization — Power BI Desktop):
+
+• Power BI Dashboard: Customer_Shopping_Dashboard.pbix (5 interactive visuals: Purchases by Category, Customers by Age Group, Total Sales (USD) by Season, Customers by Gender, and Orders by Payment Method)
+• Visual Report: Task1_Visualization_Report.pdf
+• Dataset: customer_shopping_trends.csv (500 rows, 16 columns)
+
+Quick Insights:
+- Total Revenue: $32,148 across 500 customers (Avg Purchase: $64.30, Avg Rating: 3.87/5.0)
+- Clothing leads order volume (190 orders), while Outerwear has the highest average spend ($85.05).
+- Winter ($9,931) and Fall ($9,073) generate over half of total sales.
+- Credit Card and PayPal are the top payment methods.
+
+Thank you!

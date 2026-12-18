@@ -1,0 +1,501 @@
+Customer ID,Age,Gender,Item Purchased,Category,Purchase Amount (USD),Location,Size,Color,Season,Review Rating,Subscription Status,Payment Method,Discount Applied,Frequency of Purchases,Age_Group
+1,30,Female,Loafers,Footwear,66,Dubai,M,Navy,Spring,4.8,Yes,Cash,No,Monthly,Adult
+2,32,Female,Hat,Accessories,48,Toronto,S,Blue,Spring,4.1,No,Credit Card,No,Quarterly,Adult
+3,34,Female,Sandals,Footwear,66,Alexandria,L,White,Spring,3.2,No,Venmo,No,Monthly,Adult
+4,46,Female,Loafers,Footwear,68,London,XL,White,Fall,3.7,Yes,Debit Card,Yes,Monthly,Middle_Aged
+5,58,Male,Shirt,Clothing,57,New York,M,White,Spring,4.0,No,PayPal,No,Annually,Middle_Aged
+6,55,Female,Parka,Outerwear,82,Alexandria,M,Blue,Winter,3.4,No,Cash,No,Monthly,Middle_Aged
+7,47,Female,Loafers,Footwear,64,Alexandria,M,Beige,Winter,2.5,No,Credit Card,No,Annually,Middle_Aged
+8,24,Male,Sandals,Footwear,53,Alexandria,S,Olive,Winter,3.7,No,Bank Transfer,No,Quarterly,Young
+9,24,Female,Pants,Clothing,59,Toronto,M,Beige,Fall,2.9,No,Venmo,No,Weekly,Young
+10,48,Female,Belt,Accessories,67,Dubai,M,Navy,Winter,4.7,No,Venmo,Yes,Monthly,Middle_Aged
+11,24,Male,T-Shirt,Clothing,45,Alexandria,M,Black,Spring,3.8,No,PayPal,No,Quarterly,Young
+12,38,Female,Parka,Outerwear,118,London,M,Burgundy,Summer,3.2,No,Credit Card,No,Annually,Adult
+13,45,Female,Sunglasses,Accessories,64,London,L,Blue,Summer,3.6,Yes,Credit Card,Yes,Monthly,Middle_Aged
+14,26,Female,Boots,Footwear,106,Texas,M,Black,Winter,3.0,Yes,Credit Card,Yes,Weekly,Adult
+15,28,Male,Belt,Accessories,74,London,S,Black,Fall,3.4,Yes,Credit Card,Yes,Monthly,Adult
+16,40,Female,Pants,Clothing,98,Berlin,S,Olive,Winter,4.3,No,Credit Card,No,Weekly,Adult
+17,48,Female,Watch,Accessories,33,Texas,S,Black,Spring,5.0,No,Bank Transfer,No,Quarterly,Middle_Aged
+18,55,Female,Dress,Clothing,27,London,M,Beige,Winter,4.1,No,Credit Card,No,Monthly,Middle_Aged
+19,49,Female,Sneakers,Footwear,69,Texas,L,Blue,Fall,3.7,No,Credit Card,No,Quarterly,Middle_Aged
+20,42,Male,Bag,Accessories,64,New York,XL,Navy,Fall,3.5,No,Debit Card,No,Quarterly,Middle_Aged
+21,31,Female,Sneakers,Footwear,87,Toronto,L,Navy,Winter,3.5,Yes,Cash,No,Monthly,Adult
+22,27,Male,Shirt,Clothing,58,California,M,Burgundy,Summer,4.9,No,Debit Card,No,Monthly,Adult
+23,34,Male,Parka,Outerwear,99,Dubai,S,Navy,Summer,3.6,No,Cash,No,Quarterly,Adult
+24,46,Male,Parka,Outerwear,101,London,M,White,Fall,5.0,Yes,Venmo,Yes,Quarterly,Middle_Aged
+25,45,Female,Loafers,Footwear,80,London,M,Black,Spring,4.5,No,Cash,No,Quarterly,Middle_Aged
+26,18,Male,Shirt,Clothing,39,Dubai,XL,Burgundy,Summer,2.7,No,Cash,No,Weekly,Young
+27,31,Male,Bag,Accessories,28,Dubai,M,Blue,Spring,3.3,No,Debit Card,No,Monthly,Adult
+28,57,Female,T-Shirt,Clothing,82,Texas,M,Black,Spring,3.3,No,PayPal,Yes,Bi-Weekly,Middle_Aged
+29,42,Male,Dress,Clothing,76,London,M,Burgundy,Winter,4.0,Yes,PayPal,Yes,Quarterly,Middle_Aged
+30,23,Male,Boots,Footwear,72,Texas,S,White,Fall,4.0,Yes,PayPal,Yes,Monthly,Young
+31,68,Female,Boots,Footwear,61,New York,XL,White,Summer,5.0,Yes,Credit Card,Yes,Monthly,Older
+32,41,Male,Jacket,Outerwear,74,Dubai,S,Gray,Summer,3.4,Yes,Debit Card,Yes,Bi-Weekly,Middle_Aged
+33,46,Female,Pants,Clothing,43,Toronto,S,Gray,Summer,3.9,No,Credit Card,No,Bi-Weekly,Middle_Aged
+34,46,Male,Jeans,Clothing,44,Dubai,S,Burgundy,Fall,4.1,No,Credit Card,No,Quarterly,Middle_Aged
+35,36,Male,Bag,Accessories,40,Dubai,L,Beige,Winter,4.0,Yes,Credit Card,Yes,Bi-Weekly,Adult
+36,32,Female,Pants,Clothing,65,Toronto,M,White,Winter,3.8,No,Venmo,No,Weekly,Adult
+37,68,Male,Hoodie,Clothing,45,New York,L,Olive,Summer,3.1,No,PayPal,No,Annually,Older
+38,54,Female,Bag,Accessories,62,Cairo,M,Blue,Summer,3.8,No,Cash,Yes,Quarterly,Middle_Aged
+39,52,Male,Dress,Clothing,59,New York,S,Beige,Summer,4.0,No,Venmo,No,Bi-Weekly,Middle_Aged
+40,48,Male,Hat,Accessories,59,Dubai,L,White,Fall,3.9,No,Credit Card,No,Bi-Weekly,Middle_Aged
+41,28,Female,Hat,Accessories,43,Toronto,S,White,Fall,4.1,No,Debit Card,No,Annually,Adult
+42,58,Female,Loafers,Footwear,80,Texas,S,Gray,Fall,4.9,Yes,PayPal,No,Quarterly,Middle_Aged
+43,30,Female,Boots,Footwear,82,Dubai,M,Gray,Fall,4.3,No,Credit Card,Yes,Monthly,Adult
+44,45,Female,Jeans,Clothing,65,Cairo,S,Navy,Summer,3.8,No,Cash,Yes,Bi-Weekly,Middle_Aged
+45,20,Female,Sandals,Footwear,63,London,S,Black,Summer,3.0,No,Venmo,No,Bi-Weekly,Young
+46,18,Female,Sneakers,Footwear,82,London,L,Black,Summer,3.4,No,PayPal,No,Weekly,Young
+47,45,Female,Sunglasses,Accessories,46,Texas,M,Olive,Spring,3.6,No,Cash,No,Quarterly,Middle_Aged
+48,30,Female,Sweater,Clothing,69,Dubai,M,Blue,Spring,3.9,No,PayPal,No,Weekly,Adult
+49,18,Male,Sandals,Footwear,68,California,M,Olive,Fall,3.4,No,Cash,No,Weekly,Young
+50,48,Male,Shirt,Clothing,25,Texas,L,Gray,Summer,3.2,No,Cash,No,Quarterly,Middle_Aged
+51,68,Male,Dress,Clothing,60,London,S,Blue,Spring,3.0,No,Cash,Yes,Annually,Older
+52,59,Female,Jeans,Clothing,77,Dubai,S,Beige,Fall,2.8,No,Cash,Yes,Quarterly,Middle_Aged
+53,38,Male,Sandals,Footwear,94,Giza,L,Beige,Winter,3.9,Yes,Credit Card,Yes,Monthly,Adult
+54,41,Male,Scarf,Accessories,51,New York,L,Olive,Summer,2.9,No,Cash,Yes,Monthly,Middle_Aged
+55,53,Female,Sneakers,Footwear,79,California,XL,Burgundy,Winter,3.5,Yes,Cash,Yes,Monthly,Middle_Aged
+56,56,Female,Loafers,Footwear,72,Giza,M,Olive,Winter,3.8,Yes,Cash,Yes,Bi-Weekly,Middle_Aged
+57,37,Male,Watch,Accessories,70,New York,S,Olive,Fall,3.3,Yes,Credit Card,Yes,Monthly,Adult
+58,41,Female,Hat,Accessories,62,New York,M,Olive,Fall,3.9,No,PayPal,No,Monthly,Middle_Aged
+59,45,Female,Jeans,Clothing,53,New York,L,Burgundy,Spring,4.5,Yes,PayPal,Yes,Monthly,Middle_Aged
+60,48,Male,Jeans,Clothing,92,California,S,Blue,Winter,3.7,Yes,Credit Card,Yes,Annually,Middle_Aged
+61,39,Female,Hat,Accessories,36,Texas,M,Navy,Summer,3.8,Yes,Credit Card,No,Annually,Adult
+62,39,Female,Hat,Accessories,49,London,S,Beige,Winter,4.0,No,PayPal,Yes,Weekly,Adult
+63,59,Male,Bag,Accessories,81,New York,L,Black,Fall,3.3,No,Debit Card,No,Monthly,Middle_Aged
+64,57,Male,Sandals,Footwear,87,Toronto,L,Olive,Spring,3.6,Yes,Credit Card,Yes,Bi-Weekly,Middle_Aged
+65,47,Female,Hat,Accessories,46,California,M,Blue,Spring,4.7,Yes,Debit Card,Yes,Bi-Weekly,Middle_Aged
+66,63,Male,Watch,Accessories,60,Dubai,XL,Beige,Fall,4.2,No,Cash,No,Bi-Weekly,Older
+67,36,Male,Scarf,Accessories,63,Alexandria,XL,Navy,Fall,4.4,Yes,Debit Card,No,Bi-Weekly,Adult
+68,62,Female,Sweater,Clothing,20,Alexandria,S,Olive,Spring,4.3,No,PayPal,No,Quarterly,Older
+69,48,Male,Jeans,Clothing,50,California,M,Navy,Fall,2.6,No,PayPal,No,Monthly,Middle_Aged
+70,68,Female,Bag,Accessories,57,New York,L,Gray,Winter,4.5,No,Cash,No,Annually,Older
+71,25,Female,Sweater,Clothing,65,California,S,White,Fall,4.3,Yes,Venmo,Yes,Weekly,Young
+72,32,Male,Sunglasses,Accessories,59,Alexandria,M,Olive,Fall,4.3,No,PayPal,No,Weekly,Adult
+73,46,Female,Loafers,Footwear,91,California,M,White,Spring,4.3,Yes,Cash,Yes,Monthly,Middle_Aged
+74,46,Male,Dress,Clothing,63,London,XL,Gray,Winter,3.7,No,Cash,Yes,Weekly,Middle_Aged
+75,66,Male,Dress,Clothing,37,Dubai,M,Blue,Summer,3.6,No,Debit Card,No,Bi-Weekly,Older
+76,32,Female,T-Shirt,Clothing,73,Giza,L,Burgundy,Winter,3.9,No,Credit Card,No,Annually,Adult
+77,53,Male,Sweater,Clothing,49,New York,M,Gray,Summer,3.5,No,PayPal,No,Bi-Weekly,Middle_Aged
+78,56,Female,Bag,Accessories,59,Texas,S,Blue,Fall,4.6,Yes,PayPal,No,Bi-Weekly,Middle_Aged
+79,50,Male,Watch,Accessories,39,Texas,XL,Black,Summer,2.8,No,Venmo,No,Monthly,Middle_Aged
+80,29,Female,Loafers,Footwear,103,Dubai,S,Blue,Spring,3.4,No,PayPal,No,Monthly,Adult
+81,59,Male,Scarf,Accessories,28,New York,S,Navy,Winter,5.0,Yes,PayPal,No,Monthly,Middle_Aged
+82,57,Male,Scarf,Accessories,49,London,M,Burgundy,Fall,3.4,No,Bank Transfer,No,Monthly,Middle_Aged
+83,49,Female,Loafers,Footwear,76,Toronto,L,Blue,Fall,3.6,No,PayPal,No,Quarterly,Middle_Aged
+84,44,Male,Dress,Clothing,56,Giza,M,Olive,Winter,3.2,No,Credit Card,No,Weekly,Middle_Aged
+85,44,Male,T-Shirt,Clothing,82,Toronto,S,Olive,Winter,3.9,No,Credit Card,No,Monthly,Middle_Aged
+86,40,Male,Pants,Clothing,81,New York,M,Beige,Winter,3.3,No,Credit Card,No,Quarterly,Adult
+87,49,Male,Loafers,Footwear,66,New York,M,White,Spring,3.6,No,Credit Card,No,Quarterly,Middle_Aged
+88,41,Male,Scarf,Accessories,57,London,S,White,Fall,4.5,Yes,PayPal,No,Bi-Weekly,Middle_Aged
+89,30,Female,Sweater,Clothing,66,London,M,Navy,Winter,3.3,No,Debit Card,No,Monthly,Adult
+90,27,Female,Bag,Accessories,48,Texas,S,Gray,Summer,4.5,Yes,Debit Card,Yes,Weekly,Adult
+91,31,Female,Dress,Clothing,55,Giza,M,Beige,Spring,4.2,No,Credit Card,No,Bi-Weekly,Adult
+92,44,Male,Boots,Footwear,76,Cairo,L,Navy,Winter,4.3,No,Cash,No,Weekly,Middle_Aged
+93,41,Female,Scarf,Accessories,59,Berlin,L,Olive,Fall,3.8,No,Credit Card,No,Quarterly,Middle_Aged
+94,44,Female,Watch,Accessories,73,Toronto,M,Black,Fall,5.0,Yes,Bank Transfer,Yes,Bi-Weekly,Middle_Aged
+95,48,Female,Jeans,Clothing,54,Toronto,M,Black,Winter,4.7,Yes,Credit Card,Yes,Quarterly,Middle_Aged
+96,33,Male,Bag,Accessories,38,Texas,M,Blue,Fall,3.9,No,Cash,No,Weekly,Adult
+97,60,Female,Pants,Clothing,32,Toronto,XL,Burgundy,Summer,3.5,Yes,PayPal,No,Quarterly,Middle_Aged
+98,38,Male,Pants,Clothing,74,California,S,Burgundy,Summer,4.0,Yes,Cash,Yes,Quarterly,Adult
+99,35,Female,Shirt,Clothing,58,Cairo,S,Navy,Summer,4.5,No,PayPal,No,Weekly,Adult
+100,47,Male,Coat,Outerwear,88,Alexandria,M,Olive,Spring,4.7,No,Debit Card,No,Weekly,Middle_Aged
+101,18,Female,Coat,Outerwear,69,Giza,S,Beige,Winter,4.6,No,Credit Card,No,Weekly,Young
+102,31,Female,Boots,Footwear,108,New York,S,Navy,Winter,4.2,No,Venmo,No,Quarterly,Adult
+103,54,Male,Hoodie,Clothing,44,Berlin,S,Beige,Summer,3.0,No,PayPal,No,Bi-Weekly,Middle_Aged
+104,18,Male,Jacket,Outerwear,87,New York,L,Beige,Summer,4.3,Yes,Debit Card,Yes,Monthly,Young
+105,56,Female,Boots,Footwear,93,London,L,Gray,Winter,3.0,No,Venmo,No,Monthly,Middle_Aged
+106,61,Female,Sneakers,Footwear,51,Giza,L,Gray,Spring,2.9,No,Bank Transfer,Yes,Quarterly,Older
+107,36,Male,Sunglasses,Accessories,46,London,L,Navy,Fall,3.9,No,Credit Card,No,Monthly,Adult
+108,45,Male,Hoodie,Clothing,68,Texas,M,Burgundy,Fall,4.0,No,PayPal,No,Monthly,Middle_Aged
+109,56,Female,Hoodie,Clothing,111,Alexandria,XL,Blue,Fall,4.2,No,Credit Card,No,Annually,Middle_Aged
+110,35,Female,Jacket,Outerwear,85,California,L,Blue,Spring,4.0,No,Credit Card,Yes,Weekly,Adult
+111,52,Male,Belt,Accessories,81,Alexandria,L,Burgundy,Fall,4.0,No,Cash,No,Quarterly,Middle_Aged
+112,32,Male,T-Shirt,Clothing,73,Toronto,L,Navy,Summer,3.1,No,Bank Transfer,Yes,Weekly,Adult
+113,35,Male,T-Shirt,Clothing,77,Dubai,M,Burgundy,Fall,4.0,Yes,Bank Transfer,Yes,Monthly,Adult
+114,31,Male,Sunglasses,Accessories,36,Berlin,M,White,Spring,3.2,Yes,Cash,Yes,Annually,Adult
+115,45,Female,T-Shirt,Clothing,82,Toronto,M,Blue,Fall,2.6,No,Cash,No,Quarterly,Middle_Aged
+116,56,Male,Boots,Footwear,58,Giza,S,Navy,Fall,4.5,Yes,Venmo,Yes,Quarterly,Middle_Aged
+117,39,Male,Loafers,Footwear,93,Dubai,M,Gray,Spring,3.3,No,Bank Transfer,No,Bi-Weekly,Adult
+118,24,Male,Sandals,Footwear,70,Alexandria,S,Black,Spring,4.2,No,Credit Card,No,Monthly,Young
+119,27,Female,Hat,Accessories,20,Berlin,S,Black,Spring,4.4,No,Cash,No,Bi-Weekly,Adult
+120,46,Female,Watch,Accessories,45,Dubai,XL,Gray,Summer,3.7,Yes,Debit Card,Yes,Monthly,Middle_Aged
+121,65,Male,Bag,Accessories,56,London,L,Olive,Spring,4.1,No,PayPal,No,Monthly,Older
+122,46,Female,Bag,Accessories,54,Berlin,M,Black,Winter,3.3,No,PayPal,Yes,Bi-Weekly,Middle_Aged
+123,36,Male,T-Shirt,Clothing,71,Toronto,M,Burgundy,Summer,3.0,Yes,Bank Transfer,No,Bi-Weekly,Adult
+124,51,Female,Sunglasses,Accessories,50,Toronto,M,Black,Winter,4.1,Yes,Bank Transfer,Yes,Bi-Weekly,Middle_Aged
+125,38,Male,Pants,Clothing,53,Alexandria,XL,Blue,Winter,3.8,Yes,Venmo,Yes,Bi-Weekly,Adult
+126,36,Male,Scarf,Accessories,51,Cairo,L,Navy,Spring,3.8,Yes,Debit Card,Yes,Weekly,Adult
+127,29,Female,Pants,Clothing,72,Berlin,L,Gray,Fall,5.0,Yes,Credit Card,Yes,Annually,Adult
+128,59,Female,Sweater,Clothing,62,Giza,M,White,Winter,2.8,No,PayPal,No,Monthly,Middle_Aged
+129,18,Male,Dress,Clothing,85,California,M,Burgundy,Fall,3.9,No,Cash,Yes,Weekly,Young
+130,51,Male,Belt,Accessories,36,Cairo,L,Beige,Summer,3.5,Yes,Cash,No,Quarterly,Middle_Aged
+131,35,Female,Jeans,Clothing,65,London,XL,Black,Summer,4.6,Yes,PayPal,Yes,Quarterly,Adult
+132,36,Male,Blazer,Outerwear,87,Toronto,M,Black,Spring,4.2,Yes,Cash,No,Bi-Weekly,Adult
+133,63,Male,Hat,Accessories,30,Toronto,M,Olive,Fall,3.9,No,PayPal,No,Weekly,Older
+134,32,Female,Pants,Clothing,53,Texas,M,Burgundy,Winter,3.5,Yes,Debit Card,Yes,Weekly,Adult
+135,32,Female,Belt,Accessories,58,London,M,Black,Winter,3.3,No,PayPal,No,Weekly,Adult
+136,39,Female,Shirt,Clothing,94,Texas,XL,White,Spring,4.6,Yes,PayPal,Yes,Quarterly,Adult
+137,46,Female,Blazer,Outerwear,104,California,L,Olive,Fall,5.0,Yes,Credit Card,Yes,Annually,Middle_Aged
+138,35,Female,Watch,Accessories,20,Texas,M,Black,Summer,4.0,No,Credit Card,No,Weekly,Adult
+139,21,Female,Sandals,Footwear,35,Berlin,M,Navy,Winter,3.5,Yes,Venmo,Yes,Quarterly,Young
+140,30,Male,Dress,Clothing,74,Giza,M,Black,Spring,4.2,Yes,PayPal,Yes,Weekly,Adult
+141,58,Female,Scarf,Accessories,62,California,S,Gray,Winter,5.0,Yes,Credit Card,Yes,Monthly,Middle_Aged
+142,42,Male,Watch,Accessories,76,London,M,Beige,Winter,3.8,No,Debit Card,No,Quarterly,Middle_Aged
+143,47,Female,Parka,Outerwear,66,Texas,L,Gray,Spring,4.6,No,Cash,No,Bi-Weekly,Middle_Aged
+144,38,Female,Scarf,Accessories,52,Cairo,L,Navy,Spring,3.3,No,Credit Card,No,Weekly,Adult
+145,32,Male,Sunglasses,Accessories,72,Giza,S,Gray,Winter,3.7,No,PayPal,No,Monthly,Adult
+146,63,Male,Dress,Clothing,55,London,L,Olive,Spring,4.4,Yes,Credit Card,No,Annually,Older
+147,39,Female,Dress,Clothing,58,London,L,White,Fall,4.0,No,Cash,No,Bi-Weekly,Adult
+148,35,Female,Hat,Accessories,64,Dubai,M,Black,Winter,3.6,Yes,Credit Card,Yes,Bi-Weekly,Adult
+149,55,Female,Hat,Accessories,64,Berlin,L,White,Fall,3.3,No,Credit Card,Yes,Weekly,Middle_Aged
+150,32,Female,Pants,Clothing,54,London,L,Blue,Summer,4.3,No,Credit Card,Yes,Monthly,Adult
+151,33,Female,Boots,Footwear,81,Texas,L,Beige,Summer,4.4,No,Cash,Yes,Monthly,Adult
+152,41,Female,Blazer,Outerwear,73,New York,S,White,Spring,4.6,No,Credit Card,No,Quarterly,Middle_Aged
+153,41,Female,Dress,Clothing,53,New York,S,Navy,Winter,5.0,Yes,Venmo,Yes,Quarterly,Middle_Aged
+154,44,Female,Scarf,Accessories,76,Toronto,M,Gray,Summer,3.8,No,Credit Card,No,Annually,Middle_Aged
+155,68,Male,Jeans,Clothing,46,California,S,White,Spring,3.5,No,Cash,No,Quarterly,Older
+156,45,Male,Belt,Accessories,35,Dubai,M,Burgundy,Summer,4.5,No,PayPal,No,Bi-Weekly,Middle_Aged
+157,18,Female,Shirt,Clothing,67,Alexandria,L,Blue,Winter,4.1,No,PayPal,No,Monthly,Young
+158,45,Female,Scarf,Accessories,53,Alexandria,S,White,Spring,3.5,Yes,Credit Card,Yes,Bi-Weekly,Middle_Aged
+159,41,Female,Boots,Footwear,73,Giza,M,Black,Winter,3.1,No,Debit Card,No,Bi-Weekly,Middle_Aged
+160,42,Female,Boots,Footwear,76,Alexandria,XL,Navy,Fall,4.0,No,Venmo,No,Annually,Middle_Aged
+161,44,Male,Sweater,Clothing,67,London,M,Olive,Winter,3.6,No,Credit Card,No,Quarterly,Middle_Aged
+162,41,Male,Coat,Outerwear,101,London,M,Burgundy,Winter,4.0,Yes,Credit Card,Yes,Annually,Middle_Aged
+163,40,Male,Pants,Clothing,30,Texas,M,Navy,Winter,4.3,No,Venmo,No,Monthly,Adult
+164,49,Male,Dress,Clothing,98,Giza,S,Navy,Winter,4.2,No,Cash,No,Monthly,Middle_Aged
+165,34,Male,Belt,Accessories,44,Texas,S,White,Spring,4.5,No,Credit Card,No,Monthly,Adult
+166,29,Male,Shirt,Clothing,83,Alexandria,L,Black,Winter,2.9,Yes,Credit Card,Yes,Weekly,Adult
+167,68,Female,Sneakers,Footwear,60,California,M,Black,Fall,4.2,Yes,Cash,Yes,Bi-Weekly,Older
+168,32,Female,Boots,Footwear,68,Alexandria,M,Gray,Fall,4.1,No,Debit Card,No,Monthly,Adult
+169,42,Female,Hoodie,Clothing,63,Cairo,S,Olive,Winter,3.2,Yes,Cash,Yes,Weekly,Middle_Aged
+170,22,Male,Parka,Outerwear,116,Alexandria,L,Black,Winter,3.3,No,Bank Transfer,No,Annually,Young
+171,43,Female,Sweater,Clothing,56,Alexandria,S,White,Fall,3.2,No,PayPal,Yes,Weekly,Middle_Aged
+172,29,Male,Belt,Accessories,73,California,L,Blue,Fall,4.1,Yes,PayPal,Yes,Bi-Weekly,Adult
+173,35,Male,Jeans,Clothing,50,Texas,M,Blue,Summer,5.0,Yes,PayPal,Yes,Quarterly,Adult
+174,55,Male,Jacket,Outerwear,71,London,L,Beige,Summer,4.9,No,PayPal,No,Weekly,Middle_Aged
+175,47,Female,Shirt,Clothing,56,California,M,Olive,Summer,3.6,Yes,Credit Card,Yes,Annually,Middle_Aged
+176,48,Female,Jeans,Clothing,75,Alexandria,S,Olive,Summer,4.0,No,Credit Card,No,Quarterly,Middle_Aged
+177,18,Female,Sunglasses,Accessories,20,Cairo,M,Navy,Spring,4.0,No,PayPal,No,Weekly,Young
+178,65,Male,Jacket,Outerwear,59,Dubai,L,White,Spring,3.9,No,Debit Card,No,Quarterly,Older
+179,26,Male,Coat,Outerwear,61,Berlin,S,Gray,Winter,4.0,No,Credit Card,Yes,Monthly,Adult
+180,61,Male,Sneakers,Footwear,48,Giza,M,Beige,Summer,3.9,No,PayPal,No,Quarterly,Older
+181,54,Female,Blazer,Outerwear,79,Giza,M,Beige,Winter,4.7,No,Cash,No,Quarterly,Middle_Aged
+182,49,Female,Parka,Outerwear,69,New York,S,Beige,Fall,4.7,Yes,Cash,Yes,Quarterly,Middle_Aged
+183,30,Female,Hat,Accessories,34,Giza,M,Olive,Spring,3.1,No,Debit Card,No,Monthly,Adult
+184,43,Male,Dress,Clothing,24,Giza,S,Black,Spring,4.2,No,Debit Card,Yes,Bi-Weekly,Middle_Aged
+185,35,Male,Boots,Footwear,51,California,M,Beige,Spring,4.2,No,Debit Card,No,Quarterly,Adult
+186,41,Female,Sunglasses,Accessories,77,Dubai,S,Blue,Winter,3.9,No,Credit Card,No,Annually,Middle_Aged
+187,38,Male,Shirt,Clothing,68,Dubai,M,Beige,Spring,4.7,Yes,PayPal,Yes,Monthly,Adult
+188,18,Female,Sweater,Clothing,74,Berlin,M,Olive,Fall,4.2,Yes,Cash,Yes,Quarterly,Young
+189,56,Male,Sandals,Footwear,69,New York,M,White,Winter,4.2,Yes,Credit Card,Yes,Monthly,Middle_Aged
+190,40,Female,Shirt,Clothing,49,California,M,Burgundy,Winter,4.1,Yes,Credit Card,Yes,Quarterly,Adult
+191,35,Female,Coat,Outerwear,60,New York,XL,Gray,Summer,2.5,No,Credit Card,Yes,Annually,Adult
+192,34,Male,T-Shirt,Clothing,61,Cairo,M,Navy,Spring,4.0,Yes,PayPal,Yes,Bi-Weekly,Adult
+193,46,Female,T-Shirt,Clothing,70,New York,L,Gray,Spring,3.3,No,PayPal,Yes,Bi-Weekly,Middle_Aged
+194,29,Female,Sandals,Footwear,87,Giza,M,Black,Spring,3.4,Yes,Credit Card,Yes,Monthly,Adult
+195,18,Female,Dress,Clothing,72,California,M,Blue,Spring,4.9,Yes,Debit Card,No,Monthly,Young
+196,46,Female,Sweater,Clothing,53,Alexandria,S,Beige,Fall,4.0,No,Venmo,No,Monthly,Middle_Aged
+197,48,Male,Hat,Accessories,64,Dubai,M,Navy,Winter,4.0,Yes,Credit Card,Yes,Weekly,Middle_Aged
+198,38,Male,Parka,Outerwear,84,Toronto,L,Burgundy,Fall,3.4,No,Venmo,Yes,Monthly,Adult
+199,26,Male,Pants,Clothing,62,Berlin,L,Black,Fall,3.9,No,Credit Card,No,Monthly,Adult
+200,42,Female,Sweater,Clothing,89,Cairo,M,Gray,Spring,4.3,No,Venmo,No,Monthly,Middle_Aged
+201,22,Female,Loafers,Footwear,57,Alexandria,L,Beige,Winter,3.6,Yes,Bank Transfer,Yes,Quarterly,Young
+202,28,Female,Coat,Outerwear,85,Berlin,S,Black,Fall,3.7,No,Credit Card,No,Quarterly,Adult
+203,31,Female,Scarf,Accessories,83,Toronto,S,Beige,Winter,4.6,Yes,Debit Card,Yes,Monthly,Adult
+204,52,Female,Pants,Clothing,45,Texas,L,Burgundy,Winter,2.6,No,Bank Transfer,No,Quarterly,Middle_Aged
+205,36,Male,Sweater,Clothing,44,New York,S,Olive,Summer,3.7,No,Venmo,Yes,Monthly,Adult
+206,35,Male,Hoodie,Clothing,54,Texas,S,White,Spring,3.8,Yes,Bank Transfer,No,Monthly,Adult
+207,66,Male,Dress,Clothing,56,Texas,XL,Beige,Summer,4.0,Yes,Cash,No,Monthly,Older
+208,46,Female,Hat,Accessories,24,Toronto,XL,Navy,Summer,3.8,Yes,Credit Card,No,Weekly,Middle_Aged
+209,45,Female,T-Shirt,Clothing,84,Texas,L,Beige,Winter,4.1,Yes,Venmo,Yes,Bi-Weekly,Middle_Aged
+210,36,Female,Scarf,Accessories,55,Cairo,M,Beige,Summer,4.8,No,Cash,No,Monthly,Adult
+211,33,Female,Sandals,Footwear,87,London,L,Black,Winter,3.5,No,Cash,No,Annually,Adult
+212,18,Female,Hat,Accessories,41,Dubai,S,Black,Fall,3.9,No,PayPal,Yes,Quarterly,Young
+213,54,Female,Dress,Clothing,63,Giza,M,Black,Spring,5.0,Yes,Cash,Yes,Weekly,Middle_Aged
+214,47,Female,Loafers,Footwear,51,Alexandria,M,Black,Summer,3.4,No,Credit Card,No,Monthly,Middle_Aged
+215,39,Male,Sneakers,Footwear,77,Alexandria,XL,Navy,Fall,5.0,Yes,Debit Card,No,Bi-Weekly,Adult
+216,39,Female,Sneakers,Footwear,110,Toronto,XL,Black,Fall,3.7,No,Credit Card,Yes,Quarterly,Adult
+217,51,Male,Dress,Clothing,62,California,L,Blue,Summer,5.0,Yes,Debit Card,Yes,Quarterly,Middle_Aged
+218,21,Female,Pants,Clothing,41,Texas,S,Blue,Summer,4.5,Yes,Venmo,Yes,Monthly,Young
+219,33,Male,Parka,Outerwear,92,Berlin,M,White,Fall,3.9,No,PayPal,No,Monthly,Adult
+220,26,Female,Watch,Accessories,30,Cairo,M,Navy,Spring,4.0,Yes,PayPal,No,Bi-Weekly,Adult
+221,64,Female,Sweater,Clothing,49,Giza,XL,Beige,Winter,3.4,No,PayPal,No,Monthly,Older
+222,52,Female,Belt,Accessories,29,Toronto,S,Beige,Spring,3.8,No,Bank Transfer,Yes,Quarterly,Middle_Aged
+223,18,Female,Scarf,Accessories,45,Texas,S,Olive,Spring,4.6,Yes,Debit Card,Yes,Quarterly,Young
+224,21,Male,Blazer,Outerwear,104,Cairo,L,Blue,Fall,3.7,No,PayPal,Yes,Monthly,Young
+225,39,Female,Jeans,Clothing,74,Dubai,M,Beige,Fall,3.5,No,Credit Card,Yes,Bi-Weekly,Adult
+226,35,Male,Parka,Outerwear,97,Alexandria,L,Beige,Fall,3.6,No,Credit Card,Yes,Weekly,Adult
+227,24,Female,Shirt,Clothing,36,Dubai,S,Olive,Summer,4.3,No,PayPal,Yes,Weekly,Young
+228,66,Female,Scarf,Accessories,49,Dubai,L,Olive,Winter,4.4,No,Bank Transfer,Yes,Bi-Weekly,Older
+229,45,Female,Bag,Accessories,59,Toronto,S,Navy,Fall,3.3,No,Debit Card,No,Monthly,Middle_Aged
+230,47,Female,Jeans,Clothing,55,California,S,Olive,Fall,3.3,No,Credit Card,No,Annually,Middle_Aged
+231,32,Male,Pants,Clothing,50,Giza,M,Blue,Summer,3.9,No,Venmo,Yes,Monthly,Adult
+232,50,Male,Hat,Accessories,59,Toronto,M,Gray,Spring,4.9,Yes,PayPal,Yes,Bi-Weekly,Middle_Aged
+233,36,Male,Parka,Outerwear,89,Texas,L,White,Fall,4.7,Yes,Venmo,No,Weekly,Adult
+234,37,Female,Hat,Accessories,48,London,S,Olive,Summer,3.0,No,Credit Card,No,Bi-Weekly,Adult
+235,49,Female,Blazer,Outerwear,120,Alexandria,S,Burgundy,Fall,3.9,Yes,Cash,Yes,Quarterly,Middle_Aged
+236,20,Male,Boots,Footwear,70,London,L,Blue,Spring,3.5,Yes,Venmo,No,Monthly,Young
+237,62,Female,Bag,Accessories,83,Texas,S,Olive,Winter,3.9,Yes,Credit Card,Yes,Quarterly,Older
+238,43,Female,Sneakers,Footwear,85,Giza,L,Burgundy,Fall,4.7,No,Cash,No,Quarterly,Middle_Aged
+239,58,Female,Jeans,Clothing,51,Dubai,L,Navy,Winter,3.2,Yes,Bank Transfer,Yes,Weekly,Middle_Aged
+240,27,Male,Shirt,Clothing,47,Alexandria,S,Gray,Fall,2.8,No,Credit Card,No,Monthly,Adult
+241,29,Male,Sandals,Footwear,54,Dubai,L,Gray,Spring,3.2,No,Credit Card,No,Annually,Adult
+242,26,Male,Loafers,Footwear,65,Berlin,M,Navy,Winter,3.9,No,Cash,No,Monthly,Adult
+243,44,Male,Hoodie,Clothing,70,Texas,M,Beige,Fall,4.4,Yes,PayPal,No,Weekly,Middle_Aged
+244,42,Female,Watch,Accessories,68,Alexandria,S,Blue,Winter,4.0,No,Credit Card,No,Annually,Middle_Aged
+245,35,Male,Scarf,Accessories,64,Texas,L,Navy,Summer,4.4,No,PayPal,No,Annually,Adult
+246,28,Female,Loafers,Footwear,81,Texas,M,White,Fall,2.7,No,Debit Card,Yes,Monthly,Adult
+247,25,Male,Scarf,Accessories,51,Texas,M,Burgundy,Winter,4.4,No,PayPal,Yes,Monthly,Young
+248,40,Female,Watch,Accessories,28,Giza,XL,Burgundy,Fall,3.9,Yes,PayPal,No,Bi-Weekly,Adult
+249,35,Male,Jeans,Clothing,55,London,M,Blue,Summer,4.1,No,Venmo,No,Quarterly,Adult
+250,32,Female,Scarf,Accessories,61,Giza,XL,Navy,Fall,3.3,Yes,Cash,No,Monthly,Adult
+251,61,Female,Sunglasses,Accessories,58,Texas,L,Beige,Fall,3.7,No,Venmo,No,Weekly,Older
+252,40,Female,Boots,Footwear,113,Texas,XL,Beige,Winter,3.9,No,PayPal,No,Quarterly,Adult
+253,58,Female,Bag,Accessories,70,London,XL,Burgundy,Summer,4.7,Yes,Bank Transfer,Yes,Annually,Middle_Aged
+254,34,Female,Pants,Clothing,67,Dubai,XL,Burgundy,Summer,2.8,No,Cash,No,Quarterly,Adult
+255,44,Male,Sweater,Clothing,59,Toronto,S,Blue,Winter,4.1,Yes,Credit Card,Yes,Bi-Weekly,Middle_Aged
+256,40,Female,Sneakers,Footwear,68,Dubai,L,Gray,Fall,3.1,No,Venmo,Yes,Weekly,Adult
+257,19,Male,Sneakers,Footwear,74,Dubai,L,Black,Fall,4.0,No,PayPal,No,Annually,Young
+258,60,Female,Dress,Clothing,48,Toronto,L,White,Summer,4.5,Yes,Credit Card,No,Annually,Middle_Aged
+259,39,Male,Dress,Clothing,70,Giza,M,Blue,Spring,4.8,Yes,Credit Card,Yes,Monthly,Adult
+260,51,Female,Hat,Accessories,61,Giza,XL,Burgundy,Fall,3.4,No,Cash,No,Monthly,Middle_Aged
+261,31,Male,T-Shirt,Clothing,45,Texas,S,Black,Spring,4.6,Yes,Credit Card,No,Monthly,Adult
+262,39,Male,Loafers,Footwear,86,California,M,Navy,Spring,4.5,No,PayPal,Yes,Monthly,Adult
+263,30,Female,Dress,Clothing,67,Dubai,M,White,Fall,2.8,No,Credit Card,No,Weekly,Adult
+264,57,Male,Pants,Clothing,37,Cairo,S,Navy,Fall,4.1,No,PayPal,Yes,Weekly,Middle_Aged
+265,45,Female,Jacket,Outerwear,97,Alexandria,L,Beige,Winter,4.6,Yes,PayPal,No,Bi-Weekly,Middle_Aged
+266,46,Female,Shirt,Clothing,58,Dubai,S,Olive,Summer,3.6,No,Cash,No,Quarterly,Middle_Aged
+267,59,Male,Shirt,Clothing,72,Toronto,L,Gray,Spring,3.0,No,Credit Card,No,Weekly,Middle_Aged
+268,56,Male,Jeans,Clothing,69,New York,L,Gray,Winter,4.6,Yes,Credit Card,Yes,Bi-Weekly,Middle_Aged
+269,51,Female,Hoodie,Clothing,75,New York,M,Beige,Spring,3.4,Yes,Cash,Yes,Monthly,Middle_Aged
+270,23,Female,Shirt,Clothing,65,Texas,L,Beige,Spring,3.9,Yes,PayPal,No,Bi-Weekly,Young
+271,32,Male,Jeans,Clothing,33,California,S,Black,Summer,3.7,No,Cash,No,Bi-Weekly,Adult
+272,28,Male,Shirt,Clothing,42,Alexandria,L,White,Fall,4.1,No,Credit Card,Yes,Monthly,Adult
+273,50,Male,Hoodie,Clothing,86,Texas,XL,Navy,Winter,3.4,No,Credit Card,No,Bi-Weekly,Middle_Aged
+274,43,Female,Hat,Accessories,77,Toronto,S,Gray,Winter,3.3,No,Credit Card,No,Monthly,Middle_Aged
+275,23,Male,Loafers,Footwear,87,Dubai,L,Blue,Fall,4.1,Yes,PayPal,Yes,Annually,Young
+276,39,Female,Hat,Accessories,76,Toronto,M,Blue,Spring,4.6,Yes,PayPal,Yes,Weekly,Adult
+277,22,Male,Sweater,Clothing,77,London,M,Beige,Summer,5.0,Yes,Debit Card,Yes,Annually,Young
+278,40,Female,Hat,Accessories,66,Toronto,L,Black,Fall,2.8,No,PayPal,No,Annually,Adult
+279,19,Male,Jacket,Outerwear,65,Giza,M,Black,Spring,3.9,No,Cash,No,Quarterly,Young
+280,48,Female,Loafers,Footwear,93,Cairo,L,Gray,Summer,3.1,No,Cash,No,Monthly,Middle_Aged
+281,46,Male,Pants,Clothing,63,Alexandria,M,Olive,Summer,4.3,No,Credit Card,No,Monthly,Middle_Aged
+282,66,Male,Pants,Clothing,56,Berlin,M,Beige,Spring,3.5,Yes,PayPal,Yes,Monthly,Older
+283,52,Female,Jeans,Clothing,60,London,XL,White,Fall,3.7,Yes,PayPal,Yes,Quarterly,Middle_Aged
+284,36,Male,Pants,Clothing,75,Giza,S,Blue,Fall,3.7,Yes,PayPal,Yes,Weekly,Adult
+285,52,Female,Watch,Accessories,20,Toronto,L,Gray,Spring,3.7,No,Credit Card,Yes,Annually,Middle_Aged
+286,23,Male,Bag,Accessories,66,New York,S,Olive,Fall,3.9,No,Debit Card,No,Monthly,Young
+287,28,Female,Hoodie,Clothing,53,Texas,L,Black,Winter,4.0,No,Bank Transfer,No,Quarterly,Adult
+288,45,Female,T-Shirt,Clothing,77,Giza,M,Burgundy,Fall,4.0,Yes,Credit Card,Yes,Monthly,Middle_Aged
+289,18,Female,Bag,Accessories,56,Cairo,M,Olive,Winter,3.3,Yes,Cash,Yes,Weekly,Young
+290,41,Female,Sweater,Clothing,50,Giza,M,White,Summer,4.1,No,Debit Card,No,Monthly,Middle_Aged
+291,28,Female,Sneakers,Footwear,67,Giza,M,Navy,Winter,3.7,No,PayPal,No,Monthly,Adult
+292,42,Male,Hoodie,Clothing,51,Texas,XL,Navy,Summer,4.4,No,Debit Card,No,Monthly,Middle_Aged
+293,27,Male,Coat,Outerwear,108,Cairo,M,Black,Summer,3.3,No,Cash,Yes,Bi-Weekly,Adult
+294,47,Male,Shirt,Clothing,78,Giza,M,Blue,Spring,2.8,No,Venmo,No,Bi-Weekly,Middle_Aged
+295,41,Female,Loafers,Footwear,82,Texas,L,Burgundy,Fall,3.7,No,Bank Transfer,No,Monthly,Middle_Aged
+296,59,Female,Blazer,Outerwear,78,New York,M,Blue,Summer,4.5,No,Credit Card,No,Monthly,Middle_Aged
+297,41,Female,Coat,Outerwear,92,London,M,Navy,Summer,3.8,No,PayPal,No,Annually,Middle_Aged
+298,31,Male,Sandals,Footwear,97,London,M,Olive,Winter,3.6,No,Cash,No,Bi-Weekly,Adult
+299,38,Male,Sandals,Footwear,52,Berlin,S,Gray,Summer,3.2,No,Credit Card,No,Bi-Weekly,Adult
+300,24,Female,Bag,Accessories,49,Toronto,L,Gray,Summer,5.0,Yes,PayPal,No,Bi-Weekly,Young
+301,46,Male,Loafers,Footwear,38,Giza,XL,Olive,Spring,3.1,No,Bank Transfer,No,Monthly,Middle_Aged
+302,49,Female,Jeans,Clothing,78,London,XL,Gray,Summer,3.6,Yes,Credit Card,Yes,Monthly,Middle_Aged
+303,68,Female,Hat,Accessories,77,London,XL,Burgundy,Summer,4.1,No,PayPal,No,Monthly,Older
+304,33,Female,Scarf,Accessories,45,Texas,M,Black,Summer,2.6,No,Venmo,No,Annually,Adult
+305,38,Female,Sandals,Footwear,31,Dubai,M,White,Summer,4.5,No,PayPal,No,Bi-Weekly,Adult
+306,34,Male,Hat,Accessories,68,Alexandria,L,Blue,Winter,4.1,No,PayPal,No,Quarterly,Adult
+307,44,Male,Sunglasses,Accessories,44,New York,XL,Blue,Winter,4.2,No,Bank Transfer,No,Weekly,Middle_Aged
+308,46,Female,Sunglasses,Accessories,50,Toronto,L,Burgundy,Fall,4.4,Yes,PayPal,No,Bi-Weekly,Middle_Aged
+309,40,Male,Jeans,Clothing,81,Toronto,M,Navy,Fall,4.0,Yes,Credit Card,Yes,Monthly,Adult
+310,55,Male,Pants,Clothing,78,Cairo,L,Gray,Winter,3.4,Yes,Credit Card,Yes,Weekly,Middle_Aged
+311,33,Male,Belt,Accessories,50,California,L,Black,Winter,3.6,No,Bank Transfer,No,Monthly,Adult
+312,54,Male,Watch,Accessories,45,Giza,XL,Navy,Fall,3.2,No,Credit Card,No,Quarterly,Middle_Aged
+313,48,Female,Pants,Clothing,76,Alexandria,L,Beige,Winter,4.3,Yes,PayPal,No,Quarterly,Middle_Aged
+314,41,Male,Pants,Clothing,61,Cairo,M,Navy,Winter,4.2,No,Credit Card,No,Monthly,Middle_Aged
+315,37,Female,Hoodie,Clothing,50,Texas,M,Gray,Winter,4.6,No,PayPal,Yes,Monthly,Adult
+316,68,Male,Jeans,Clothing,60,London,M,Black,Fall,3.9,No,Bank Transfer,No,Monthly,Older
+317,30,Female,Sweater,Clothing,61,Texas,M,Gray,Spring,4.3,No,PayPal,No,Weekly,Adult
+318,45,Male,Sandals,Footwear,70,New York,XL,Beige,Spring,3.9,Yes,Bank Transfer,Yes,Weekly,Middle_Aged
+319,31,Female,Dress,Clothing,42,Dubai,M,Olive,Fall,3.4,No,Credit Card,No,Quarterly,Adult
+320,64,Female,Coat,Outerwear,105,London,M,Olive,Fall,4.0,No,PayPal,Yes,Annually,Older
+321,53,Male,Jacket,Outerwear,40,Berlin,M,Blue,Summer,3.8,Yes,Venmo,No,Weekly,Middle_Aged
+322,32,Male,Sunglasses,Accessories,48,New York,L,White,Fall,3.9,No,PayPal,No,Monthly,Adult
+323,48,Female,Dress,Clothing,55,Giza,M,Navy,Fall,3.1,No,Credit Card,No,Quarterly,Middle_Aged
+324,44,Male,Scarf,Accessories,60,California,S,Olive,Winter,3.2,No,Venmo,Yes,Quarterly,Middle_Aged
+325,34,Male,Loafers,Footwear,76,Texas,XL,Gray,Spring,4.1,No,PayPal,Yes,Monthly,Adult
+326,51,Female,Sunglasses,Accessories,62,California,M,Blue,Summer,4.2,No,Cash,No,Monthly,Middle_Aged
+327,46,Male,Sandals,Footwear,74,Toronto,M,Black,Winter,3.5,Yes,Bank Transfer,No,Quarterly,Middle_Aged
+328,44,Female,Bag,Accessories,67,Cairo,S,Black,Winter,4.1,No,Credit Card,No,Quarterly,Middle_Aged
+329,40,Male,Hat,Accessories,61,Texas,M,Navy,Winter,3.4,No,PayPal,Yes,Weekly,Adult
+330,47,Female,Jeans,Clothing,47,California,L,Gray,Winter,4.1,Yes,Credit Card,Yes,Annually,Middle_Aged
+331,44,Female,Boots,Footwear,115,Giza,XL,Blue,Winter,4.9,Yes,PayPal,No,Weekly,Middle_Aged
+332,42,Male,Pants,Clothing,37,London,S,Gray,Summer,4.5,Yes,Credit Card,No,Quarterly,Middle_Aged
+333,33,Male,Boots,Footwear,72,Toronto,XL,Gray,Summer,4.2,No,Cash,No,Weekly,Adult
+334,63,Male,Loafers,Footwear,71,Texas,L,White,Summer,4.8,No,Credit Card,No,Bi-Weekly,Older
+335,27,Male,Dress,Clothing,69,Cairo,M,Gray,Fall,3.3,No,Cash,No,Weekly,Adult
+336,47,Male,Scarf,Accessories,56,Cairo,S,Olive,Winter,3.5,Yes,Credit Card,No,Monthly,Middle_Aged
+337,37,Male,Sweater,Clothing,73,California,M,Olive,Summer,3.6,Yes,PayPal,Yes,Bi-Weekly,Adult
+338,64,Male,Boots,Footwear,51,London,XL,Olive,Fall,3.6,No,PayPal,No,Bi-Weekly,Older
+339,29,Female,Pants,Clothing,53,New York,M,Gray,Summer,2.5,No,Debit Card,Yes,Monthly,Adult
+340,31,Female,Coat,Outerwear,71,New York,M,White,Spring,3.6,No,PayPal,Yes,Monthly,Adult
+341,28,Female,Dress,Clothing,45,Toronto,L,White,Spring,3.4,No,PayPal,Yes,Quarterly,Adult
+342,45,Male,Jacket,Outerwear,87,Cairo,XL,White,Spring,4.2,No,Venmo,No,Annually,Middle_Aged
+343,23,Female,Sneakers,Footwear,96,Cairo,L,Olive,Winter,3.9,No,Cash,No,Quarterly,Young
+344,35,Female,Belt,Accessories,39,Alexandria,L,Burgundy,Summer,3.4,No,Credit Card,Yes,Weekly,Adult
+345,18,Male,Sneakers,Footwear,91,Berlin,S,Blue,Winter,4.1,No,Venmo,Yes,Bi-Weekly,Young
+346,44,Female,Loafers,Footwear,83,California,XL,Navy,Fall,4.5,Yes,PayPal,No,Annually,Middle_Aged
+347,34,Female,Parka,Outerwear,72,Alexandria,M,Black,Spring,3.6,Yes,Credit Card,No,Weekly,Adult
+348,22,Male,Sweater,Clothing,52,New York,S,Beige,Spring,3.4,No,PayPal,No,Monthly,Young
+349,55,Male,Hat,Accessories,59,Berlin,XL,Black,Winter,2.8,Yes,Credit Card,No,Annually,Middle_Aged
+350,24,Female,Sweater,Clothing,49,London,S,Beige,Summer,3.4,Yes,Credit Card,Yes,Annually,Young
+351,51,Female,Bag,Accessories,65,Giza,S,Gray,Winter,3.3,No,Debit Card,No,Monthly,Middle_Aged
+352,32,Female,Jeans,Clothing,66,Giza,L,Burgundy,Spring,4.1,Yes,Credit Card,Yes,Quarterly,Adult
+353,62,Male,Watch,Accessories,30,Cairo,M,Beige,Fall,3.2,No,Debit Card,No,Monthly,Older
+354,51,Male,Scarf,Accessories,32,Dubai,S,Beige,Winter,3.4,No,Bank Transfer,No,Quarterly,Middle_Aged
+355,28,Female,Sunglasses,Accessories,51,Alexandria,L,Gray,Summer,3.0,No,Cash,No,Weekly,Adult
+356,29,Male,Watch,Accessories,31,Giza,L,Burgundy,Summer,3.8,No,Debit Card,Yes,Weekly,Adult
+357,49,Female,Boots,Footwear,90,New York,L,Olive,Winter,4.3,Yes,Debit Card,Yes,Monthly,Middle_Aged
+358,38,Female,Sneakers,Footwear,77,London,S,Beige,Summer,4.0,No,Bank Transfer,No,Bi-Weekly,Adult
+359,39,Male,Bag,Accessories,30,London,M,Navy,Summer,4.1,Yes,PayPal,Yes,Quarterly,Adult
+360,58,Female,Watch,Accessories,21,Dubai,L,Gray,Summer,2.8,No,Credit Card,No,Bi-Weekly,Middle_Aged
+361,31,Female,Jacket,Outerwear,111,Giza,S,Burgundy,Summer,3.7,Yes,PayPal,Yes,Annually,Adult
+362,42,Female,Shirt,Clothing,80,New York,S,Gray,Winter,3.8,Yes,Cash,Yes,Quarterly,Middle_Aged
+363,53,Male,Jeans,Clothing,61,New York,S,Black,Winter,3.5,No,Credit Card,No,Monthly,Middle_Aged
+364,52,Male,T-Shirt,Clothing,39,Cairo,M,Gray,Summer,3.8,No,Cash,No,Quarterly,Middle_Aged
+365,39,Male,Belt,Accessories,50,Dubai,S,Gray,Winter,4.5,No,Credit Card,No,Bi-Weekly,Adult
+366,37,Female,Bag,Accessories,27,Texas,L,Gray,Spring,4.2,No,Venmo,No,Monthly,Adult
+367,18,Female,Boots,Footwear,87,California,XL,Black,Spring,3.5,Yes,Credit Card,Yes,Bi-Weekly,Young
+368,27,Male,Watch,Accessories,43,Berlin,S,White,Fall,4.1,No,Credit Card,No,Quarterly,Adult
+369,45,Female,Hoodie,Clothing,91,Alexandria,L,Navy,Winter,4.4,Yes,Credit Card,Yes,Quarterly,Middle_Aged
+370,39,Male,Blazer,Outerwear,80,Berlin,S,Gray,Spring,3.6,Yes,Credit Card,No,Annually,Adult
+371,42,Male,Loafers,Footwear,56,London,S,Black,Spring,4.5,Yes,Credit Card,Yes,Annually,Middle_Aged
+372,55,Female,Jeans,Clothing,64,Giza,L,Gray,Fall,4.0,Yes,Credit Card,Yes,Annually,Middle_Aged
+373,26,Male,Dress,Clothing,32,London,M,Navy,Winter,3.2,Yes,Credit Card,Yes,Bi-Weekly,Adult
+374,38,Female,Jeans,Clothing,54,Dubai,XL,Black,Spring,4.0,No,Credit Card,No,Annually,Adult
+375,43,Female,Hoodie,Clothing,57,New York,M,Navy,Summer,4.2,Yes,PayPal,Yes,Monthly,Middle_Aged
+376,32,Male,Hoodie,Clothing,84,New York,S,Navy,Fall,3.9,Yes,PayPal,Yes,Monthly,Adult
+377,60,Female,Parka,Outerwear,48,Toronto,M,White,Summer,3.7,No,PayPal,No,Monthly,Middle_Aged
+378,53,Male,Hat,Accessories,71,Alexandria,S,Burgundy,Spring,3.6,Yes,PayPal,Yes,Bi-Weekly,Middle_Aged
+379,45,Male,Belt,Accessories,59,Cairo,XL,Black,Spring,4.1,No,Credit Card,No,Bi-Weekly,Middle_Aged
+380,64,Male,Sandals,Footwear,85,London,L,Olive,Summer,3.7,No,Credit Card,No,Bi-Weekly,Older
+381,22,Male,Scarf,Accessories,54,Berlin,M,Beige,Fall,3.8,No,Credit Card,No,Weekly,Young
+382,41,Female,Coat,Outerwear,108,Texas,M,Burgundy,Winter,3.9,No,Debit Card,No,Monthly,Middle_Aged
+383,46,Female,Boots,Footwear,58,Alexandria,L,Olive,Fall,3.4,Yes,Bank Transfer,Yes,Annually,Middle_Aged
+384,29,Male,Scarf,Accessories,72,Texas,L,Olive,Fall,3.5,Yes,Venmo,Yes,Monthly,Adult
+385,45,Male,Jeans,Clothing,56,Giza,S,Burgundy,Winter,2.5,No,PayPal,No,Monthly,Middle_Aged
+386,27,Female,Jacket,Outerwear,52,Toronto,S,Burgundy,Summer,4.0,No,Cash,Yes,Monthly,Adult
+387,50,Female,Sandals,Footwear,47,London,S,White,Summer,3.0,No,PayPal,No,Monthly,Middle_Aged
+388,55,Female,Coat,Outerwear,98,New York,M,Burgundy,Winter,4.1,Yes,Debit Card,Yes,Bi-Weekly,Middle_Aged
+389,45,Female,Hoodie,Clothing,41,London,M,Gray,Summer,3.9,No,Debit Card,No,Quarterly,Middle_Aged
+390,18,Male,Loafers,Footwear,82,London,S,Black,Fall,4.1,No,Venmo,No,Bi-Weekly,Young
+391,28,Female,Sunglasses,Accessories,35,London,M,Olive,Winter,3.4,Yes,Venmo,Yes,Quarterly,Adult
+392,48,Male,Dress,Clothing,28,New York,M,Blue,Spring,4.0,Yes,PayPal,Yes,Quarterly,Middle_Aged
+393,41,Male,Scarf,Accessories,77,Texas,S,White,Fall,4.7,No,Debit Card,Yes,Monthly,Middle_Aged
+394,18,Male,Sandals,Footwear,87,Cairo,XL,Black,Spring,5.0,Yes,Debit Card,Yes,Quarterly,Young
+395,57,Female,T-Shirt,Clothing,39,California,L,Blue,Spring,4.3,No,PayPal,No,Bi-Weekly,Middle_Aged
+396,43,Female,Belt,Accessories,55,New York,M,Olive,Fall,3.9,No,Venmo,No,Annually,Middle_Aged
+397,30,Male,Sandals,Footwear,81,Texas,M,White,Summer,3.1,No,Credit Card,Yes,Quarterly,Adult
+398,54,Male,Sweater,Clothing,75,Berlin,M,Burgundy,Winter,4.1,No,Bank Transfer,No,Quarterly,Middle_Aged
+399,32,Female,Bag,Accessories,60,Berlin,L,Gray,Winter,3.6,No,Debit Card,No,Quarterly,Adult
+400,32,Male,Sunglasses,Accessories,82,California,M,Navy,Winter,4.4,Yes,Credit Card,No,Quarterly,Adult
+401,46,Female,Pants,Clothing,48,London,M,Navy,Summer,3.7,Yes,Cash,Yes,Annually,Middle_Aged
+402,64,Male,Jacket,Outerwear,78,Alexandria,XL,Olive,Summer,3.6,No,Credit Card,No,Monthly,Older
+403,62,Female,Boots,Footwear,65,California,L,White,Summer,3.8,No,Debit Card,No,Quarterly,Older
+404,46,Female,Jeans,Clothing,58,London,L,Navy,Spring,4.2,Yes,Debit Card,Yes,Quarterly,Middle_Aged
+405,47,Female,Jacket,Outerwear,92,London,M,Navy,Winter,4.3,Yes,Cash,Yes,Monthly,Middle_Aged
+406,51,Female,Jacket,Outerwear,85,Berlin,S,Black,Summer,3.7,Yes,Venmo,Yes,Annually,Middle_Aged
+407,25,Female,Jeans,Clothing,61,California,L,Burgundy,Summer,3.3,Yes,Credit Card,Yes,Monthly,Young
+408,49,Female,Loafers,Footwear,68,Berlin,M,Black,Winter,5.0,Yes,Credit Card,Yes,Monthly,Middle_Aged
+409,31,Female,Shirt,Clothing,67,Berlin,L,Blue,Summer,5.0,No,PayPal,No,Weekly,Adult
+410,45,Male,Coat,Outerwear,70,Texas,L,Black,Spring,4.3,Yes,Credit Card,Yes,Bi-Weekly,Middle_Aged
+411,38,Female,Bag,Accessories,43,Cairo,M,Navy,Spring,3.0,No,PayPal,No,Quarterly,Adult
+412,48,Male,Belt,Accessories,50,New York,M,Black,Fall,3.3,No,Credit Card,No,Monthly,Middle_Aged
+413,43,Male,T-Shirt,Clothing,80,Dubai,M,Navy,Winter,4.3,Yes,PayPal,No,Monthly,Middle_Aged
+414,18,Female,Parka,Outerwear,46,Texas,M,Olive,Spring,4.5,No,PayPal,No,Bi-Weekly,Young
+415,43,Female,Sweater,Clothing,82,Berlin,L,Black,Winter,3.0,No,Venmo,No,Monthly,Middle_Aged
+416,49,Male,Pants,Clothing,57,Toronto,L,Olive,Winter,3.6,No,Credit Card,No,Quarterly,Middle_Aged
+417,47,Male,Sweater,Clothing,94,Cairo,M,Burgundy,Winter,4.2,Yes,Venmo,Yes,Annually,Middle_Aged
+418,40,Female,Boots,Footwear,63,Toronto,L,Gray,Summer,4.6,Yes,PayPal,Yes,Weekly,Adult
+419,62,Male,Hoodie,Clothing,61,New York,M,Black,Spring,3.9,Yes,PayPal,Yes,Monthly,Older
+420,45,Female,Coat,Outerwear,123,Toronto,L,Beige,Winter,2.8,No,PayPal,No,Monthly,Middle_Aged
+421,47,Female,Scarf,Accessories,40,Texas,M,White,Summer,4.1,No,PayPal,No,Monthly,Middle_Aged
+422,55,Male,Hoodie,Clothing,85,California,L,Black,Fall,4.4,No,Credit Card,No,Monthly,Middle_Aged
+423,46,Female,Sweater,Clothing,69,Cairo,L,Gray,Winter,3.7,No,PayPal,No,Monthly,Middle_Aged
+424,29,Male,Sweater,Clothing,63,Alexandria,M,Navy,Spring,4.0,No,Credit Card,No,Monthly,Adult
+425,18,Female,Sunglasses,Accessories,59,Texas,M,Black,Winter,3.4,No,PayPal,No,Monthly,Young
+426,35,Male,Loafers,Footwear,99,Texas,L,Burgundy,Winter,3.6,Yes,Cash,No,Monthly,Adult
+427,51,Female,Sweater,Clothing,54,Texas,M,Olive,Fall,4.3,No,PayPal,No,Monthly,Middle_Aged
+428,36,Female,Loafers,Footwear,49,Alexandria,L,Blue,Summer,3.9,No,Debit Card,No,Quarterly,Adult
+429,51,Female,T-Shirt,Clothing,64,Texas,XL,Gray,Winter,4.3,Yes,Credit Card,Yes,Quarterly,Middle_Aged
+430,43,Female,Loafers,Footwear,78,Cairo,XL,Gray,Fall,4.6,No,Bank Transfer,No,Bi-Weekly,Middle_Aged
+431,58,Male,Coat,Outerwear,85,Alexandria,M,Burgundy,Fall,3.1,No,Debit Card,No,Quarterly,Middle_Aged
+432,37,Female,Sneakers,Footwear,96,California,L,Black,Winter,3.7,Yes,Bank Transfer,Yes,Quarterly,Adult
+433,47,Female,Sneakers,Footwear,97,London,XL,Navy,Fall,3.8,No,Debit Card,No,Weekly,Middle_Aged
+434,48,Female,Sandals,Footwear,55,London,M,Burgundy,Summer,3.7,Yes,Credit Card,Yes,Monthly,Middle_Aged
+435,61,Female,Jeans,Clothing,50,Berlin,S,Navy,Spring,4.5,Yes,Cash,Yes,Bi-Weekly,Older
+436,19,Male,Shirt,Clothing,37,Toronto,S,Blue,Summer,3.9,Yes,Credit Card,Yes,Quarterly,Young
+437,35,Female,Jeans,Clothing,97,New York,L,Navy,Fall,3.1,No,Debit Card,Yes,Bi-Weekly,Adult
+438,52,Male,Belt,Accessories,60,Dubai,M,Gray,Fall,3.8,No,Cash,Yes,Quarterly,Middle_Aged
+439,61,Female,Boots,Footwear,90,Cairo,M,Blue,Fall,4.1,Yes,Credit Card,Yes,Bi-Weekly,Older
+440,44,Male,Scarf,Accessories,29,Toronto,M,White,Summer,4.6,Yes,Venmo,Yes,Monthly,Middle_Aged
+441,37,Female,Loafers,Footwear,85,New York,L,Blue,Winter,4.3,Yes,Credit Card,Yes,Annually,Adult
+442,51,Female,Dress,Clothing,82,Dubai,M,Black,Winter,4.3,Yes,Cash,Yes,Monthly,Middle_Aged
+443,52,Male,Loafers,Footwear,61,Berlin,XL,Navy,Summer,3.9,No,Debit Card,No,Annually,Middle_Aged
+444,36,Male,Dress,Clothing,82,Dubai,L,Olive,Fall,3.6,No,Credit Card,No,Annually,Adult
+445,45,Male,Shirt,Clothing,102,Berlin,XL,Olive,Fall,3.3,No,Cash,No,Annually,Middle_Aged
+446,56,Female,Sneakers,Footwear,61,Cairo,XL,Blue,Fall,3.9,No,Debit Card,No,Bi-Weekly,Middle_Aged
+447,66,Female,Parka,Outerwear,64,Alexandria,M,Blue,Spring,3.5,No,Credit Card,Yes,Quarterly,Older
+448,51,Male,Scarf,Accessories,50,London,L,Beige,Winter,5.0,Yes,PayPal,Yes,Weekly,Middle_Aged
+449,42,Female,Pants,Clothing,100,Texas,S,Beige,Winter,4.8,Yes,Credit Card,Yes,Monthly,Middle_Aged
+450,40,Male,Bag,Accessories,72,Alexandria,XL,Navy,Fall,4.1,No,Cash,Yes,Annually,Adult
+451,48,Male,Jeans,Clothing,66,Dubai,M,Burgundy,Winter,3.9,No,Credit Card,Yes,Quarterly,Middle_Aged
+452,39,Male,Jacket,Outerwear,93,Cairo,L,Beige,Winter,3.7,No,Bank Transfer,No,Monthly,Adult
+453,43,Male,Sneakers,Footwear,52,Berlin,L,Black,Summer,3.0,No,Venmo,Yes,Monthly,Middle_Aged
+454,27,Male,T-Shirt,Clothing,79,Alexandria,S,Burgundy,Fall,3.6,No,Credit Card,No,Quarterly,Adult
+455,58,Female,Sweater,Clothing,59,California,L,Navy,Fall,3.8,No,PayPal,No,Quarterly,Middle_Aged
+456,26,Female,Shirt,Clothing,64,Toronto,S,Gray,Winter,3.9,No,Cash,No,Monthly,Adult
+457,35,Male,Parka,Outerwear,96,Texas,M,Gray,Spring,4.3,Yes,Debit Card,Yes,Annually,Adult
+458,42,Female,Watch,Accessories,47,Dubai,M,Burgundy,Summer,4.6,Yes,PayPal,Yes,Bi-Weekly,Middle_Aged
+459,67,Female,Boots,Footwear,81,Dubai,M,Navy,Winter,3.6,Yes,Credit Card,Yes,Bi-Weekly,Older
+460,36,Female,Belt,Accessories,50,Berlin,L,Gray,Summer,3.7,Yes,Credit Card,No,Monthly,Adult
+461,32,Male,Hat,Accessories,71,California,XL,Black,Winter,4.6,No,Bank Transfer,No,Annually,Adult
+462,34,Male,Jeans,Clothing,80,Berlin,M,Navy,Summer,4.2,No,PayPal,No,Bi-Weekly,Adult
+463,63,Male,Jacket,Outerwear,101,Texas,M,Black,Winter,3.5,No,Venmo,No,Bi-Weekly,Older
+464,18,Female,Shirt,Clothing,81,Toronto,XL,Olive,Winter,3.7,No,PayPal,Yes,Weekly,Young
+465,28,Female,Scarf,Accessories,47,Dubai,L,Blue,Summer,4.0,Yes,Venmo,No,Quarterly,Adult
+466,68,Female,Sneakers,Footwear,68,Alexandria,S,Gray,Winter,3.7,No,Credit Card,Yes,Bi-Weekly,Older
+467,49,Female,Belt,Accessories,54,London,XL,Blue,Summer,4.0,No,Credit Card,No,Monthly,Middle_Aged
+468,27,Male,Coat,Outerwear,98,Toronto,S,Blue,Fall,5.0,Yes,Venmo,No,Annually,Adult
+469,40,Male,Pants,Clothing,48,Alexandria,L,Black,Fall,4.2,Yes,Bank Transfer,No,Weekly,Adult
+470,42,Female,Bag,Accessories,59,Toronto,M,Olive,Winter,4.4,Yes,PayPal,Yes,Monthly,Middle_Aged
+471,52,Female,Scarf,Accessories,51,Alexandria,L,Olive,Spring,3.1,Yes,PayPal,Yes,Monthly,Middle_Aged
+472,65,Female,Hat,Accessories,36,Toronto,S,Gray,Summer,3.4,No,PayPal,Yes,Quarterly,Older
+473,46,Male,Dress,Clothing,89,Dubai,S,Burgundy,Fall,4.4,No,PayPal,No,Bi-Weekly,Middle_Aged
+474,34,Male,T-Shirt,Clothing,73,Alexandria,L,Gray,Fall,4.0,No,Credit Card,Yes,Monthly,Adult
+475,51,Female,Hoodie,Clothing,93,Dubai,S,Black,Fall,2.5,Yes,Venmo,No,Bi-Weekly,Middle_Aged
+476,32,Male,Jeans,Clothing,60,Alexandria,M,Olive,Spring,4.1,No,Credit Card,No,Quarterly,Adult
+477,28,Female,Watch,Accessories,45,Texas,L,White,Summer,4.8,No,Debit Card,No,Quarterly,Adult
+478,18,Female,Watch,Accessories,49,Berlin,L,Navy,Winter,2.9,Yes,Credit Card,Yes,Weekly,Young
+479,21,Male,Sunglasses,Accessories,46,Giza,S,Olive,Spring,4.6,No,Credit Card,No,Monthly,Young
+480,29,Female,Watch,Accessories,44,Alexandria,M,Beige,Summer,2.5,No,Cash,No,Annually,Adult
+481,26,Female,Bag,Accessories,36,California,XL,Navy,Winter,4.3,No,PayPal,No,Weekly,Adult
+482,45,Male,Shirt,Clothing,53,New York,M,Gray,Spring,4.0,Yes,Cash,No,Bi-Weekly,Middle_Aged
+483,25,Female,Sunglasses,Accessories,50,Cairo,S,Black,Fall,2.5,No,Credit Card,No,Monthly,Young
+484,18,Male,Shirt,Clothing,67,California,S,Gray,Summer,4.3,Yes,Bank Transfer,Yes,Bi-Weekly,Young
+485,27,Female,Jeans,Clothing,81,Giza,M,Olive,Winter,4.7,Yes,Debit Card,Yes,Bi-Weekly,Adult
+486,35,Female,Scarf,Accessories,52,Alexandria,XL,Olive,Fall,4.3,Yes,Venmo,No,Monthly,Adult
+487,33,Female,Bag,Accessories,66,Giza,M,Navy,Winter,4.1,No,Credit Card,No,Bi-Weekly,Adult
+488,61,Female,Shirt,Clothing,59,Cairo,S,Black,Spring,3.8,Yes,PayPal,No,Monthly,Older
+489,33,Female,Bag,Accessories,20,Berlin,M,Olive,Fall,2.6,No,PayPal,No,Quarterly,Adult
+490,52,Female,Belt,Accessories,56,Berlin,S,Beige,Winter,4.5,Yes,Cash,Yes,Monthly,Middle_Aged
+491,41,Male,Boots,Footwear,82,New York,M,Black,Summer,4.7,No,PayPal,No,Weekly,Middle_Aged
+492,40,Female,Watch,Accessories,20,Toronto,XL,Olive,Summer,4.4,No,Credit Card,No,Quarterly,Adult
+493,30,Female,Bag,Accessories,48,California,L,Black,Spring,2.6,No,PayPal,No,Bi-Weekly,Adult
+494,40,Female,Jeans,Clothing,99,Berlin,S,Gray,Winter,3.2,Yes,Credit Card,Yes,Quarterly,Adult
+495,31,Female,Boots,Footwear,70,Alexandria,M,Beige,Fall,3.6,Yes,PayPal,Yes,Bi-Weekly,Adult
+496,43,Female,Watch,Accessories,55,Giza,S,Beige,Fall,2.8,No,Credit Card,No,Quarterly,Middle_Aged
+497,38,Male,Belt,Accessories,34,Dubai,S,Beige,Fall,3.7,No,Credit Card,No,Bi-Weekly,Adult
+498,29,Female,Hat,Accessories,81,Giza,L,Burgundy,Fall,3.9,No,Cash,Yes,Bi-Weekly,Adult
+499,54,Male,Dress,Clothing,64,Toronto,M,White,Fall,2.9,No,PayPal,Yes,Monthly,Middle_Aged
+500,47,Male,Scarf,Accessories,45,California,L,Burgundy,Summer,4.2,No,PayPal,No,Weekly,Middle_Aged
