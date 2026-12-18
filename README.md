@@ -1,6 +1,8 @@
 # Customer Shopping Trends — Data Analysis & ML Project
 
 University project covering **Data Preprocessing, EDA & Visualization, Feature Engineering, Linear Regression, and a Simple Neural Network** on the Customer Shopping Trends practice dataset (synthetic dataset: 500 rows, 16 columns).
+## Key Insights
+- Customers aged 25–40 drive the highest spending.
 
 ## Project Structure
 
